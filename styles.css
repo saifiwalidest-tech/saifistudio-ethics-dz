@@ -885,3 +885,127 @@ mark.search-hit {
   .tailed-panel { margin: 0.2rem 0.35rem 0.75rem; padding: 0.85rem 0.9rem; }
   .footer-links { text-align: right; }
 }
+
+/* Video Lectures Section */
+.videos-section {
+  padding: 1.5rem 0 0.5rem;
+}
+
+.videos-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.videos-note {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  background: var(--dz-white);
+  border: 1px solid var(--border-subtle);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+}
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.15rem;
+}
+
+.video-card {
+  background: var(--dz-white);
+  border: 1.5px solid var(--dz-green-border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.video-card-upcoming {
+  border-style: dashed;
+  border-color: var(--dz-red-border);
+  background: linear-gradient(180deg, var(--dz-white) 0%, var(--dz-red-soft) 100%);
+}
+
+.video-card-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+.video-card-head h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.45;
+  color: var(--ink-primary);
+}
+
+.video-player-wrap {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #0d1511;
+  border: 1px solid var(--border-subtle);
+}
+
+.video-player-wrap video,
+.video-player-wrap iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 240px;
+  border: 0;
+  background: #0d1511;
+}
+
+.video-desc {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  flex: 1;
+}
+
+.video-card-foot {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-sm {
+  padding: 0.4rem 0.85rem;
+  font-size: 0.84rem;
+}
+
+.video-upcoming-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.6rem 1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px dashed var(--dz-red-border);
+  color: var(--ink-secondary);
+  gap: 0.45rem;
+}
+
+.upcoming-icon {
+  color: var(--dz-red);
+}
+
+.video-upcoming-box strong {
+  color: var(--dz-red-dark);
+  font-size: 1rem;
+}
+
+.video-upcoming-box p {
+  margin: 0;
+  font-size: 0.86rem;
+}
