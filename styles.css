@@ -172,6 +172,47 @@ body {
   font-weight: 600;
 }
 
+.qr-card {
+  background: var(--dz-white);
+  border: 1.5px solid var(--dz-green-border);
+  border-top: 4px solid var(--dz-red);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.75rem;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.qr-card img {
+  display: block;
+  width: 108px;
+  height: 108px;
+  border-radius: 6px;
+}
+
+.qr-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--dz-green-dark);
+}
+
+.qr-caption a {
+  color: var(--dz-red);
+  text-decoration: none;
+  font-size: 0.72rem;
+}
+
+.qr-caption a:hover {
+  text-decoration: underline;
+}
+
 .hero-meta-grid {
   margin-top: 1.35rem;
   display: grid;
