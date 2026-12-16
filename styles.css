@@ -333,6 +333,13 @@ body {
 }
 .btn-green:hover { background: var(--dz-green-dark); }
 
+.btn-red {
+  background: var(--dz-red);
+  color: var(--dz-white);
+  text-decoration: none;
+}
+.btn-red:hover { background: var(--dz-red-dark); }
+
 .btn-red-outline {
   background: var(--dz-white);
   color: var(--dz-red);
