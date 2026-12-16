@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" aria-label="شعار العدالة واحترام القانون - saifistudio">
+  <defs>
+    <linearGradient id="dzGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#006233"/>
+      <stop offset="100%" stop-color="#004422"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer octagonal justice seal -->
+  <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#006233" stroke-width="3.5"/>
+  <circle cx="60" cy="60" r="50" fill="#F4FAF6" stroke="#D21034" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- Crescent & Star top accent -->
+  <path d="M64 18a11 11 0 1 0 0 18 9 9 0 1 1 0-18z" fill="#D21034"/>
+  <polygon points="68,24 69.5,27 72.8,27.3 70.2,29.4 71,32.6 68,30.9 65,32.6 65.8,29.4 63.2,27.3 66.5,27" fill="#D21034"/>
+  <!-- Pillar of Law -->
+  <rect x="57" y="38" width="6" height="42" rx="2" fill="url(#dzGrad)"/>
+  <rect x="44" y="80" width="32" height="6" rx="3" fill="#006233"/>
+  <rect x="38" y="86" width="44" height="5" rx="2.5" fill="#D21034"/>
+  <!-- Balance Beam -->
+  <rect x="26" y="42" width="68" height="4.5" rx="2.25" fill="#006233"/>
+  <circle cx="60" cy="44" r="4.5" fill="#D21034" stroke="#FFFFFF" stroke-width="1.5"/>
+  <!-- Left Scale Pan -->
+  <path d="M31 46.5L23 64h16L31 46.5z" stroke="#006233" stroke-width="2" fill="none"/>
+  <path d="M21 64c0 5.5 4.5 9 10 9s10-3.5 10-9H21z" fill="#006233"/>
+  <!-- Right Scale Pan -->
+  <path d="M89 46.5L81 64h16L89 46.5z" stroke="#006233" stroke-width="2" fill="none"/>
+  <path d="M79 64c0 5.5 4.5 9 10 9s10-3.5 10-9H79z" fill="#006233"/>
+  <!-- Open Law Book at base -->
+  <path d="M40 95c7-3 14-2 20 2 6-4 13-5 20-2v7c-7-3-14-2-20 2-6-4-13-5-20-2v-7z" fill="#FFFFFF" stroke="#006233" stroke-width="2"/>
+</svg>
