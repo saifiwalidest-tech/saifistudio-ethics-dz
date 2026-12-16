@@ -171,6 +171,7 @@
         if (axisCard) {
           axisCard.classList.add("open");
           axisCard.scrollIntoView({ behavior: "smooth", block: "start" });
+          // Auto-open first subtopic if none open
           const firstSub = axisCard.querySelector(".subtopic-item");
           if (firstSub && !axisCard.querySelector(".subtopic-item.open")) {
             firstSub.classList.add("open");
@@ -260,6 +261,7 @@
       })
       .join("");
 
+    // Bind Level 1 (Axis) toggles
     lecturesListEl.querySelectorAll(".axis-trigger").forEach((btn) => {
       btn.addEventListener("click", () => {
         const card = btn.closest(".axis-card");
@@ -268,6 +270,7 @@
       });
     });
 
+    // Bind Level 2 (Tailed Subtopic) toggles
     lecturesListEl.querySelectorAll(".subtopic-trigger").forEach((btn) => {
       btn.addEventListener("click", () => {
         const item = btn.closest(".subtopic-item");
@@ -310,4 +313,18 @@
   });
 
   renderLectures();
+
+  // Pause any currently playing video when another video is clicked or played
+  const videos = Array.from(document.querySelectorAll(".videos-section video"));
+  function pauseOtherVideos(activeVideo) {
+    videos.forEach((other) => {
+      if (other !== activeVideo && !other.paused) {
+        other.pause();
+      }
+    });
+  }
+  videos.forEach((video) => {
+    video.addEventListener("play", () => pauseOtherVideos(video));
+    video.addEventListener("click", () => pauseOtherVideos(video));
+  });
 })();

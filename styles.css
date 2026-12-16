@@ -1009,3 +1009,48 @@ mark.search-hit {
   margin: 0;
   font-size: 0.86rem;
 }
+
+/* Social Channel Image Links */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+}
+
+.footer-social {
+  margin-top: 0;
+  margin-bottom: 0.55rem;
+  justify-content: flex-end;
+}
+
+.social-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+  line-height: 0;
+}
+
+.social-icon-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.social-icon-link:focus-visible {
+  outline: 2px solid var(--dz-white);
+  outline-offset: 2px;
+}
+
+.social-icon-link img {
+  display: block;
+  border-radius: 12px;
+}
+
+@media (max-width: 680px) {
+  .footer-social {
+    justify-content: flex-start;
+  }
+}
